@@ -27,7 +27,7 @@ commonmark = "0.33.0"
 # Storage / configuration runtime (bundled into both loader distributions).
 hikari = "7.1.0"
 tomlkt = "0.6.1"
-sqlite-jdbc = "3.54.1.0"
+sqlite-jdbc = "3.55.0.0"
 h2 = "2.5.252"
 postgresql = "42.7.15"
 mariadb = "4.0.0"
